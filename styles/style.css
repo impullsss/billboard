@@ -1,0 +1,145 @@
+:root{
+  --c-primary:#3b82f6;
+  --c-dark:#1e293b;
+  --c-border:#d1d5db;
+  --c-muted:#64748b;
+}
+
+.container {
+  max-width: 1296px;
+  margin-inline: auto;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+.header__top {
+  background: var(--c-dark);
+}
+.header__bar {
+  background: #fff;
+  margin-top: 24px;
+}
+.header__authorization {
+  color: #fff;
+  display: flex;
+  gap: 24px;
+  min-height: 54px;
+  justify-content: flex-end;
+  align-items: center;
+}
+.header__authorization a {
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.header__authorization-new_bill {
+  background: var(--c-primary);
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.header__nav {
+  display: grid;
+  grid-template-columns: auto max-content 1fr;
+  align-items: center;
+  column-gap: 24px;
+  min-height: 36px;
+}
+
+.header__nav-categories {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--c-primary);
+  padding: 8px 12px;
+  cursor: pointer;
+  color: var(--c-primary);
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.header__nav-search {
+  display: flex;
+  height: 100%;
+}
+.header__nav-search input {
+  flex: 1;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--c-border);
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+}
+.search__submit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--c-primary);
+  color: #fff;
+  border: 1px solid var(--c-primary);
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.main__content {
+  margin-top: 56px;
+}
+
+.main__content-product {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(306px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.main__content h2 {
+  font-size: 24px;
+}
+
+.ad-card {
+  max-width: 306px;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+.ad-card img {
+  max-height: 240px;
+}
+
+.ad-card h3 {
+  color: var(--c-primary);
+}
+
+.ad-card a {
+  text-decoration: none;
+}
+
+.ad-card .price {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.ad-card .time {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--c-muted);
+}
+
+.ad-card .city {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--c-muted);
+}
+
+.footer {
+  margin-top: 56px;
+}
